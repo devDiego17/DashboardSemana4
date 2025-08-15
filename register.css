@@ -1,0 +1,34 @@
+#rol {
+    width: 100%;                     
+    padding: 10px 15px;              
+    border-radius: 12px;             
+    border: 1px solid #d0d7de;       
+    background-color: #f9fbfd;       
+    color: #111827;                  
+    font-size: 15px;                 
+    font-weight: 500;                
+    appearance: none;                
+    outline: none;                   
+    transition: all 0.3s ease;       
+
+    /* Se mantiene la flecha con SVG embebido para compatibilidad y consistencia visual */
+    background-image: url("data:image/svg+xml;utf8,<svg fill='black' height='20' viewBox='0 0 24 24' width='20' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/></svg>");
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    background-size: 18px;
+}
+
+#rol:invalid {
+    color: #9ca3af; /* gris suave para placeholder, mejora legibilidad */
+}
+
+#rol:hover {
+    border-color: #3b82f6;  /* azul más visible al pasar el mouse */
+    background-color: #f1f5ff; /* fondo sutil para dar feedback */
+    cursor: pointer;  /* indica claramente que es interactivo */
+}
+
+#rol:focus {
+    border-color: #2563eb;  /* azul intenso al enfocarse */
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.3); /* efecto "glow" accesible */
+}
